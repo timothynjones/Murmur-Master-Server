@@ -275,6 +275,44 @@
         "image" : "https://timothynjones.github.io/Murmur-Master-Server/update-message-images/portraitimage.jpg",
         "messagePart1": "Hi there — I'm Timothy Jones, a Cardiology registrar and the founder of Murmur Master.\n\nAuscultation is one of the few clinical skills you can't really learn from a textbook and it comes up in your exams. That's where Murmur Master comes in. I've spent quite a long time developing it, and it's now being used by thousands of medical students and doctors worldwide. \n\nImperial have provided free access to everyone in your year — but a lot haven't claimed theirs yet!",
         "messagePart2": "If it's been useful to you, tell them. A word from a classmate does more than any message from me. All they need to do is go back to their welcome email, copy their unique code and redeem it in the app.\n\nThank you for being part of it and I really look forward to see how you get on."
+    },
+    {
+        "id" : "2f7824e5-f02a-4f67-b9a1-d6c81acff465",
+        "updateType" : "appUpdate",
+        "specificSoftwareVersion" : "5.0.0",
+        "updateStartTimeStamp" : 1797811200,
+        "updateLastTimeStamp" : 1801440000,
+        "userPaymentStatus" : "all",
+        "userCohort" : "all",
+        "userCountry" : "all",
+        "platforms" : [
+            "ios"
+        ],
+        "title" : "What's new in version 5.0?",
+        "summary" : "The Daily Challenge is coming!",
+        "shortTitle" : "What's new?",
+        "messagePart1" : "From Monday 4 January, there's a new question waiting for you every day in Learn: one quick heart or lung question, the same for everyone, with a clear explanation once you've answered.\n\nAnswer each day to build your run. Not on Pro yet? Every 7th day of your run unlocks that day's full explanation for free.",
+        "messagePart2" : "Also new:\n- Test is now Cases: the same 100+ clinical cases, with a clearer name.\n- Test your ear: jump from a sound you're learning straight into a quick quiz.\n- Optional daily reminders, at a time that suits you (Help, then Settings).\n\nWe'd love to hear what you think!"
+    },
+    {
+        "id" : "7d07b0b9-7570-4002-8934-3f9f8d820e46",
+        "updateType" : "other",
+        "updateStartTimeStamp" : 1798848000,
+        "updateLastTimeStamp" : 1800230400,
+        "userPaymentStatus" : "all",
+        "userCohort" : "all",
+        "userCountry" : "all",
+        "platforms" : [
+            "ios"
+        ],
+        "specificInstitutionalCohortIds" : [
+            "imperial-2026"
+        ],
+        "title" : "Prof Sam's Daily Challenge starts Monday",
+        "summary" : "One question a day, from 4 January",
+        "shortTitle" : "Daily Challenge",
+        "messagePart1" : "From Monday 4 January, Prof Sam's Daily Challenge will be at the top of Learn: one heart or lung question a day, the same for everyone in your year.\n\nIt only takes a minute, and it's a great way to keep your auscultation sharp before finals.",
+        "messagePart2" : "To see it, make sure Murmur Master is updated to the latest version from the App Store.\n\nAnswer each day to build your run. Good luck!"
     }
     
 ]
